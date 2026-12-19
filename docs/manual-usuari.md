@@ -233,7 +233,7 @@ Els jugadors veuen el compendi sense el bestiari.
 
 ## Daus, mòbil, idioma i tema
 
-**Daus.** El panell de daus és a la dreta (al mòbil, al botó **Daus**). Hi ha avantatge i desavantatge, expressions com `2d6+3` o `4d6kh3`, i el màster pot fer tirades secretes. Totes les tirades queden a «Tirades de la taula».
+**Daus.** El panell de daus és a la dreta (al mòbil, al botó **Daus**). Hi ha avantatge i desavantatge, expressions com `2d6+3` o `4d6kh3`, i el màster pot fer tirades secretes. Cada tipus de dau té el seu color, i en les tirades de fins a nou daus es veu el valor de cada un: els que no compten (el descartat amb avantatge, o els que lleva `kh3`) ixen esvaïts. El d100 són dos daus, desenes i unitats. Totes les tirades queden a «Tirades de la taula».
 
 **Al mòbil.** Tot s'adapta a una columna. Al mapa, mou amb un dit i fes zoom amb dos.
 

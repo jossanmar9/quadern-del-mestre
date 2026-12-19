@@ -233,7 +233,7 @@ Los jugadores ven el compendio sin el bestiario.
 
 ## Dados, móvil, idioma y tema
 
-**Dados.** El panel de dados está a la derecha (en el móvil, en el botón **Dados**). Hay ventaja y desventaja, expresiones como `2d6+3` o `4d6kh3`, y el máster puede hacer tiradas secretas. Todas las tiradas quedan en «Tiradas de la mesa».
+**Dados.** El panel de dados está a la derecha (en el móvil, en el botón **Dados**). Hay ventaja y desventaja, expresiones como `2d6+3` o `4d6kh3`, y el máster puede hacer tiradas secretas. Cada tipo de dado tiene su color, y en las tiradas de hasta nueve dados se ve el valor de cada uno: los que no cuentan (el descartado con ventaja, o los que quita `kh3`) salen atenuados. El d100 son dos dados, decenas y unidades. Todas las tiradas quedan en «Tiradas de la mesa».
 
 **En el móvil.** Todo se adapta a una columna. En el mapa, mueve con un dedo y haz zoom con dos.
 

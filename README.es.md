@@ -1,4 +1,4 @@
-<p align="center"><img src="logo-nom.png" alt="Quadern del Mestre" width="280"></p>
+<p align="center"><img src="logo-nom.png" alt="Quadern del Mestre" width="420"></p>
 
 <p align="center">
   <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/jossanmar9/quadern-del-mestre?label=versi%C3%B3n&color=8C2A1C" alt="Última versión"></a>
