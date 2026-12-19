@@ -135,6 +135,7 @@ Solo hace falta **Python 3.8 o más nuevo**, sin dependencias. `quadern.py` se g
 | `src/web/fitxes.js`, `combat.js`, `compendi.js` | Fichas, combate y compendio |
 | `src/web/diari.js`, `master.js`, `so.js`, `partides.js` | Diario y documentos, pestaña del máster, música y ambiente, partidas |
 | `src/web/dades.js` | Reglas: habilidades, estados, clases, espacios de conjuro, PX, generadores |
+| `src/web/fonts/` | Las tipografías (Alegreya e IM Fell English, OFL), que van dentro del programa |
 | `src/web/i18n.js` | Las traducciones al castellano (para añadir un idioma, copia el bloque `es`) |
 | `docs/` | Los manuales en Markdown y las capturas |
 | `tests/` | Las pruebas automáticas del servidor |
@@ -157,6 +158,7 @@ Otras herramientas:
 python3 eines/paquet-linux.py             # hace el .deb y el .tar.gz en dist/
 sh eines/manuals-pdf.sh dist/manuals      # hace los manuales en PDF (hace falta Chrome o Chromium)
 python3 eines/web.py _site                # genera la web
+python3 eines/captures.py                 # rehace las capturas de los manuales (hace falta Playwright)
 ```
 
 ## Publicar una versión
@@ -184,7 +186,7 @@ Las propuestas de mejora y las correcciones son bienvenidas. Si has encontrado u
 ## Uso de inteligencia artificial
 
 Este proyecto se ha hecho con ayuda de IA:
-- **Imágenes:** el logo se ha generado con IA.
+- **Imágenes:** el logo y los dados se han hecho con IA.
 - **Código y documentación:** el programa, las traducciones, los README, los manuales, los paquetes y la web se han escrito con un asistente de IA (Claude, de Anthropic) y se han revisado a mano.
 - **Compendio en valenciano:** el SRD 5.2.1 se ha traducido al valenciano con IA a partir de la traducción oficial al castellano, siguiendo la normativa de la AVL y un glosario común ([`eines/traduccio/glossari.md`](eines/traduccio/glossari.md)). Es una traducción no oficial; si encuentras errores, abre una incidencia.
 

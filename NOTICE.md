@@ -25,7 +25,11 @@ distribueix amb la mateixa llicència CC BY 4.0, amb l'atribució de dalt i indi
 també inclou. / Es una traducción no oficial al valenciano, hecha con IA a partir de la traducción oficial
 al castellano. En caso de duda, vale la traducción oficial al castellano.
 
-**Imatges / Imágenes.** El logo s'ha generat amb IA per a aquest projecte i es distribueix amb
+**Tipografies / Tipografías.** [Alegreya](https://github.com/huertatipografica/Alegreya) i
+[IM Fell English](https://iginomarini.com/fell/) són lliures, amb llicència SIL Open Font License
+(`src/web/fonts/OFL-*.txt`), i van dins del programa. / Son libres y van dentro del programa.
+
+**Imatges / Imágenes.** El logo i els daus s'han fet amb IA per a aquest projecte i es distribuïxen amb
 la mateixa llicència que el programa.
 
 Projecte de fans no oficial, sense relació amb Wizards of the Coast. «Dungeons & Dragons» i

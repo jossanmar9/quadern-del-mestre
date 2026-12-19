@@ -135,6 +135,7 @@ Només cal **Python 3.8 o més nou**, sense dependències. `quadern.py` es gener
 | `src/web/fitxes.js`, `combat.js`, `compendi.js` | Fitxes, combat i compendi |
 | `src/web/diari.js`, `master.js`, `so.js`, `partides.js` | Diari i documents, pestanya del màster, música i ambient, partides |
 | `src/web/dades.js` | Regles: habilitats, estats, classes, espais de conjur, PX, generadors |
+| `src/web/fonts/` | Les tipografies (Alegreya i IM Fell English, OFL), que van dins del programa |
 | `src/web/i18n.js` | Les traduccions al castellà (per a afegir un idioma, copia el bloc `es`) |
 | `docs/` | Els manuals en Markdown i les captures |
 | `tests/` | Les proves automàtiques del servidor |
@@ -157,6 +158,7 @@ Altres eines:
 python3 eines/paquet-linux.py             # fa el .deb i el .tar.gz a dist/
 sh eines/manuals-pdf.sh dist/manuals      # fa els manuals en PDF (cal Chrome o Chromium)
 python3 eines/web.py _site                # genera la web
+python3 eines/captures.py                 # refà les captures dels manuals (cal Playwright)
 ```
 
 ## Publicar una versió
@@ -184,7 +186,7 @@ Les propostes de millora i les correccions són benvingudes. Si has trobat una e
 ## Ús d'intel·ligència artificial
 
 Aquest projecte s'ha fet amb ajuda d'IA:
-- **Imatges:** el logo s'ha generat amb IA.
+- **Imatges:** el logo i els daus s'han fet amb IA.
 - **Codi i documentació:** el programa, les traduccions, els README, els manuals, els paquets i la web s'han escrit amb un assistent d'IA (Claude, d'Anthropic) i s'han revisat a mà.
 - **Compendi en valencià:** el SRD 5.2.1 s'ha traduït al valencià amb IA a partir de la traducció oficial al castellà, seguint la normativa de l'AVL i un glossari comú ([`eines/traduccio/glossari.md`](eines/traduccio/glossari.md)). És una traducció no oficial; si hi trobes errades, obri una incidència.
 

@@ -264,7 +264,7 @@
 @media (max-width:760px){.snd-grid{grid-template-columns:minmax(0,1fr)}}
 
 /* v1.4: regles de la partida i càrrega */
-.camp-new{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:flex-end}
+.camps>.camp-new{display:flex;flex-direction:row;flex-wrap:wrap;gap:10px 14px;align-items:flex-end}
 .camp-new .field{flex:1 1 220px}
 .rules-presets{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
 .rules-preset{display:flex;flex-direction:column;gap:4px;text-align:left;padding:12px 14px;border:1px solid var(--line-2);border-radius:var(--r);background:var(--surface);color:var(--ink);cursor:pointer;font:inherit}

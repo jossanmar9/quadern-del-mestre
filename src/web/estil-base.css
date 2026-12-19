@@ -151,7 +151,7 @@ textarea.in{resize:vertical;min-height:120px;line-height:1.5;border:1px solid va
 
 .sheet{display:flex;flex-direction:column;gap:20px;padding:24px;background:var(--surface);border:1px solid var(--line-2);outline:1px solid var(--line);outline-offset:-7px;border-radius:var(--r);box-shadow:var(--shadow)}
 .sheet-head{display:grid;grid-template-columns:minmax(0,2fr) repeat(4,minmax(0,1fr));gap:12px;align-items:end}
-#c-name{font:400 38px/1.05 var(--f-display);border:0;border-bottom:1px solid var(--line-2);border-radius:0;background:transparent;padding:4px 0;color:var(--accent)}
+#c-name{font:400 32px/1.1 var(--f-display);border:0;border-bottom:1px solid var(--line-2);border-radius:0;background:transparent;padding:4px 0;color:var(--accent)}
 #c-name:disabled{border-style:none}
 .swatches{display:flex;gap:6px;flex-wrap:wrap}
 .sw{width:24px;height:24px;border-radius:50%;border:2px solid var(--surface);box-shadow:0 0 0 1px var(--line-2);cursor:pointer}

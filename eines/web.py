@@ -224,9 +224,7 @@ def pagina(t, l, base, v):
 <meta property="og:image" content="{WEB}img/{l}/{primera}.jpg">
 <link rel="icon" href="{base}img/icona.png">
 <link rel="alternate" hreflang="{t['altre']}" href="{t['altre_url']}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+SC:wght@500&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{base}fonts/fonts.css">
 <link rel="stylesheet" href="{base}estil.css">
 <script>try{{var t=localStorage.getItem('qdm-tema');if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
 </head>
@@ -355,6 +353,13 @@ def main():
         (eixida / d).mkdir(parents=True, exist_ok=True)
     shutil.copy(ROOT / "src" / "web" / "logo.png", eixida / "img" / "icona.png")
     shutil.copy(Path(__file__).with_name("web.css"), eixida / "estil.css")
+    # Les tipografies de l'app (lliures, OFL), servides des de la mateixa web: sense Google Fonts
+    sys.path.insert(0, str(ROOT))
+    import build  # noqa: E402
+    (eixida / "fonts").mkdir(exist_ok=True)
+    for f in (ROOT / "src" / "web" / "fonts").iterdir():
+        shutil.copy(f, eixida / "fonts" / f.name)
+    (eixida / "fonts" / "fonts.css").write_text(build.fonts_css(lambda f: f), encoding="utf-8")
     for l in ("ca", "es"):
         for c in CAPTURES:
             shutil.copy(ROOT / "docs" / "imatges" / l / f"{c}.jpg", eixida / "img" / l / f"{c}.jpg")

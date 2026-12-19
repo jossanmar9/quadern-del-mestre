@@ -208,6 +208,9 @@ def document(md_path):
             seccions[-1].append((None, b[-1]))
     index = "".join(f'<a href="#{slug(s[0][0])}"><span class="n">{i}</span>{html.escape(s[0][0])}</a>'
                     for i, s in enumerate(seccions, 1))
+    sys.path.insert(0, str(ROOT))
+    import build  # noqa: E402  (les mateixes tipografies que l'app, de src/web/fonts)
+    fonts = build.fonts_css(lambda f: (ROOT / "src" / "web" / "fonts" / f).as_uri())
     logo = "data:image/png;base64," + base64.b64encode((ROOT / "logo.png").read_bytes()).decode()
     cos = "".join('<section class="seccio">' + "".join(h for _, h in s) + "</section>" for s in seccions)
     estil = ESTIL % {"titol": titol.replace('"', ""), "pagina": T["pagina"]}
@@ -216,8 +219,8 @@ def document(md_path):
 <head>
 <meta charset="utf-8">
 <title>{html.escape(titol)} · Quadern del Mestre</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,600;1,400&family=Alegreya+SC:wght@600&family=IM+Fell+English&display=swap">
-<style>{estil}</style>
+<style>{fonts}
+{estil}</style>
 </head>
 <body class="{'salts' if len(seccions) >= 10 else ''}">
 <div class="portada">

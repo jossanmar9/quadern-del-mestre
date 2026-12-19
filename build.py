@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Construeix quadern.py: ajunta la pàgina web de src/web/, el compendi SRD de src/srd/,
+"""Construeix quadern.py: ajunta la pàgina web de src/web/ (amb les seues tipografies), el compendi SRD de src/srd/,
 el codi QR de src/qr.py i la finestra de src/finestra.py, i ho incrusta dins del servidor
 src/servidor.py, perquè tot el programa siga un sol fitxer.
 
@@ -25,6 +25,28 @@ def data_uri(name):
     return "data:image/png;base64," + base64.b64encode((WEB / name).read_bytes()).decode()
 
 
+# Les tipografies van dins de la pàgina: així l'app es veu igual sense Internet i els mòbils no
+# demanen res a cap servidor de fora. Són lliures (SIL Open Font License, src/web/fonts/OFL-*.txt).
+FONTS = [  # (família, fitxer, pes, estil)
+    ("Alegreya", "alegreya.woff", "400 900", "normal"),
+    ("Alegreya", "alegreya-italic.woff", "400 900", "italic"),
+    ("Alegreya SC", "alegreya-sc-medium.woff", "500", "normal"),
+    ("IM Fell English", "im-fell-english.woff", "400", "normal"),
+    ("IM Fell English", "im-fell-english-italic.woff", "400", "italic"),
+    ("IM Fell English SC", "im-fell-english-sc.woff", "400", "normal"),
+]
+
+
+def fonts_css(url=None):
+    """Les regles @font-face. Per defecte, amb les tipografies incrustades (data:); amb `url`, enllaçades."""
+    out = []
+    for fam, fitxer, pes, estil in FONTS:
+        src = url(fitxer) if url else "data:font/woff;base64," + base64.b64encode((WEB / "fonts" / fitxer).read_bytes()).decode()
+        out.append(f'@font-face{{font-family:"{fam}";src:url("{src}") format("woff");font-weight:{pes};'
+                   f'font-style:{estil};font-display:swap}}')
+    return "\n".join(out)
+
+
 def b64_lines(data):
     blob = base64.b64encode(data).decode()
     return "\n".join(blob[i:i + 100] for i in range(0, len(blob), 100))
@@ -33,8 +55,7 @@ def b64_lines(data):
 def main():
     page = (
         "<title>Quadern del Mestre</title>\n"
-        + read("fonts.html")
-        + "<style>\n" + read("estil-base.css") + "\n" + read("estil.css") + "</style>\n"
+        + "<style>\n" + fonts_css() + "\n" + read("estil-base.css") + "\n" + read("estil.css") + "</style>\n"
         + read("cos.html").replace("__LOGO__", data_uri("logo.png"))
         + "<script>\n(() => {\n\"use strict\";\n" + "\n".join(read(s) for s in SCRIPTS) + "\n})();\n</script>\n"
     )
